@@ -108,4 +108,4 @@ python run_churn_prediction.py --train path/to/train.csv --test path/to/test.csv
 
 ## 许可证
 
-本项目暂未附带开源许可证（LICENSE）。如需引用或二次使用，请先联系作者获得许可。
+本项目基于 [MIT License](LICENSE) 开源，可自由使用、修改与商用，仅需保留原始版权声明。
